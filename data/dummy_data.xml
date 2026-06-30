@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="dummy_record_1" model="dummy.record">
+        <field name="name">First Dummy Record</field>
+        <field name="notes">Created during module installation.</field>
+    </record>
+
+</odoo>
