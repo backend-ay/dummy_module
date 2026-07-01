@@ -1,0 +1,4 @@
+[submodule "backend-ay/public_submodule"]
+	path = backend-ay/public_submodule
+	url = git@github.com:backend-ay/public_submodule.git
+	branch = main
